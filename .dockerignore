@@ -1,0 +1,6 @@
+.git
+.next
+node_modules
+data
+*.db
+test-e2e*.mjs
